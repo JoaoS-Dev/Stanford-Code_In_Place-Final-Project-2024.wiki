@@ -5,6 +5,8 @@ The **URL Image Alt Text Checker** was developed as my final project for the [St
 
 The idea was born after participating in a webinar titled **"Panel: Accessibility in Tech & Education"**, hosted by Code in Place. The event explored the importance of digital accessibility and inspired me to create a tool that raises awareness and helps improve accessibility practices on the web.
 
+<img width="600" alt="access" src="https://github.com/user-attachments/assets/8ab9591c-41fc-417c-a794-eb5533d21c82" />
+
 ---
 
 ## Purpose
