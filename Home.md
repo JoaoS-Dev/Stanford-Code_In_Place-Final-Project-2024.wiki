@@ -12,7 +12,7 @@ The application helps analyze a webpage to check whether images have **descripti
 - [How to Use](How-to-Use)
 - [Planned Features](Planned-Features)
 - [Accessibility and WCAG](Accessibility-and-WCAG)
-- [Credits & Acknowledgments](Credits-&-Acknowledgments)
+- [Project Credits & Acknowledgments](Project-Credits-&-Acknowledgments)
 
 ---
 
