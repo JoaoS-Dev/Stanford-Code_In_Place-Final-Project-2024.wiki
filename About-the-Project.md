@@ -1,11 +1,15 @@
 # About the Project
 
 ## Origin and Motivation
-The **URL Image Alt Text Checker** was developed as my final project for the [Stanford University Code in Place](https://codeinplace.stanford.edu) 2024 program, taught by Prof. Mehran Sahami and Prof. Chris Piech.  
+The **URL Image Alt Text Checker** was developed as my final project for the [Stanford University Code in Place](https://codeinplace.stanford.edu) 2024 program, taught by Professor Mehran Sahami and Professor Chris Piech.  
 
 The idea was born after participating in a webinar titled **"Panel: Accessibility in Tech & Education"**, hosted by Code in Place. The event explored the importance of digital accessibility and inspired me to create a tool that raises awareness and helps improve accessibility practices on the web.
 
-<img width="600" alt="access" src="https://github.com/user-attachments/assets/8ab9591c-41fc-417c-a794-eb5533d21c82" />
+<p align="center">
+<img width="600" alt="Accessibility in Tech & Education banner with book, stationery, and decorative leaves." src="https://github.com/user-attachments/assets/8ab9591c-41fc-417c-a794-eb5533d21c82" />
+</p>
+<p align="center"><em>
+Illustrated banner with the text “Accessibility in Tech & Education – Code in Place 2024” written on a ribbon in front of a pink book decorated with drawings of the sun, clouds, and planets. Surrounding the book are doodles of a pencil, ruler, paper plane, and decorative leaves in orange and yellow tones.</em></p>
 
 ---
 
